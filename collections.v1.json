@@ -1,0 +1,2746 @@
+{
+  "manifestVersion": 1,
+  "publishedAt": "2026-06-28",
+  "collections": [
+    {
+      "id": "human-condition",
+      "collectionOrder": 1,
+      "title": "The Human Condition",
+      "subtitle": "Existential Masterpieces",
+      "tagline": "Faith, identity, and the silence after the question.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Philosophy with plot — slow cinema that still hurts.",
+      "description": "A cross-era syllabus in existential cinema — European art film at its most accessible and demanding.",
+      "ratingMix": [
+        "NR",
+        "PG",
+        "R"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 490,
+          "tmdbMediaType": "movie",
+          "title": "The Seventh Seal",
+          "year": 1957,
+          "format": "film",
+          "iptvMatchHints": [
+            "Seventh Seal",
+            "7th Seal"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 1398,
+          "tmdbMediaType": "movie",
+          "title": "Stalker",
+          "year": 1979,
+          "format": "film",
+          "iptvMatchHints": [
+            "Stalker"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 797,
+          "tmdbMediaType": "movie",
+          "title": "Persona",
+          "year": 1966,
+          "format": "film",
+          "iptvMatchHints": [
+            "Persona"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 593,
+          "tmdbMediaType": "movie",
+          "title": "Solaris",
+          "year": 1972,
+          "format": "film",
+          "iptvMatchHints": [
+            "Solaris"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 5156,
+          "tmdbMediaType": "movie",
+          "title": "Bicycle Thieves",
+          "year": 1948,
+          "format": "film",
+          "iptvMatchHints": [
+            "Bicycle Thieves",
+            "The Bicycle Thief"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "architecture-tragedy",
+      "collectionOrder": 2,
+      "title": "Architecture of a Tragedy",
+      "subtitle": "Holocaust & Accountability",
+      "tagline": "How ordinary rooms became history's crime scene.",
+      "difficultyTier": "Cinephile Challenge",
+      "curatorsNote": "Structure before intimacy — Shoah dominates; plan multiple sittings.",
+      "description": "A responsible path through the Holocaust and its adjudication — context before testimony.",
+      "ratingMix": [
+        "TV-14",
+        "R",
+        "NR"
+      ],
+      "formatMix": [
+        "series",
+        "doc",
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 960,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 79352,
+          "tmdbMediaType": "tv",
+          "title": "Hitler's Circle of Evil",
+          "year": 2018,
+          "format": "series",
+          "iptvMatchHints": [
+            "Hitler Circle of Evil",
+            "Hitlers Circle"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 284,
+          "tmdbMediaType": "movie",
+          "title": "Night and Fog",
+          "year": 1956,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Night and Fog",
+            "Nuit et brouillard"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 1428,
+          "tmdbMediaType": "movie",
+          "title": "Shoah",
+          "year": 1985,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Shoah"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 4,
+          "tmdbId": 1420,
+          "tmdbMediaType": "movie",
+          "title": "The Last Days",
+          "year": 1998,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Last Days"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 523179,
+          "tmdbMediaType": "movie",
+          "title": "The Accountant of Auschwitz",
+          "year": 2018,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Accountant of Auschwitz"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "singularity",
+      "collectionOrder": 3,
+      "title": "The Singularity",
+      "subtitle": "AI Consciousness",
+      "tagline": "When the mirror learns your name.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Each film upgrades the question: Can it think? Love? Hurt?",
+      "description": "Five films chart how cinema imagined the moment we build something that builds us back.",
+      "ratingMix": [
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 600,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 174903,
+          "tmdbMediaType": "movie",
+          "title": "Moon",
+          "year": 2009,
+          "format": "film",
+          "iptvMatchHints": [
+            "Moon"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 264660,
+          "tmdbMediaType": "movie",
+          "title": "Ex Machina",
+          "year": 2014,
+          "format": "film",
+          "iptvMatchHints": [
+            "Ex Machina"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 152601,
+          "tmdbMediaType": "movie",
+          "title": "Her",
+          "year": 2013,
+          "format": "film",
+          "iptvMatchHints": [
+            "Her"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 345887,
+          "tmdbMediaType": "movie",
+          "title": "Upgrade",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Upgrade"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 603,
+          "tmdbMediaType": "movie",
+          "title": "The Matrix",
+          "year": 1999,
+          "format": "film",
+          "iptvMatchHints": [
+            "Matrix",
+            "The Matrix"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "anatomy-heist",
+      "collectionOrder": 4,
+      "title": "Anatomy of a Heist",
+      "subtitle": "Clocks, Crews & Getaways",
+      "tagline": "Clocks, crews, and the poetry of the getaway.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Process over loot — tension architecture across five eras.",
+      "description": "Five eras of heist craftsmanship from noir precision to Boston working-class pressure.",
+      "ratingMix": [
+        "NR",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 660,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 961,
+          "tmdbMediaType": "movie",
+          "title": "The Killing",
+          "year": 1956,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Killing"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 934,
+          "tmdbMediaType": "movie",
+          "title": "Rififi",
+          "year": 1955,
+          "format": "film",
+          "iptvMatchHints": [
+            "Rififi",
+            "Du rififi chez les hommes"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 949,
+          "tmdbMediaType": "movie",
+          "title": "Heat",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Heat"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 388,
+          "tmdbMediaType": "movie",
+          "title": "Inside Man",
+          "year": 2009,
+          "format": "film",
+          "iptvMatchHints": [
+            "Inside Man"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 23160,
+          "tmdbMediaType": "movie",
+          "title": "The Town",
+          "year": 2010,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Town"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "alien-escalation",
+      "collectionOrder": 5,
+      "title": "The Alien Escalation",
+      "subtitle": "Contact as Escalation",
+      "tagline": "They started as shadows. We made them wars.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "See how each decade reframes the other — monster to propaganda.",
+      "description": "Alien-contact cinema as escalating response — hunter, survivors, military, loops, satire.",
+      "ratingMix": [
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 600,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 106,
+          "tmdbMediaType": "movie",
+          "title": "Predator",
+          "year": 1987,
+          "format": "film",
+          "iptvMatchHints": [
+            "Predator"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 2787,
+          "tmdbMediaType": "movie",
+          "title": "Pitch Black",
+          "year": 2000,
+          "format": "film",
+          "iptvMatchHints": [
+            "Pitch Black"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 679,
+          "tmdbMediaType": "movie",
+          "title": "Aliens",
+          "year": 1986,
+          "format": "film",
+          "iptvMatchHints": [
+            "Aliens"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 137113,
+          "tmdbMediaType": "movie",
+          "title": "Edge of Tomorrow",
+          "year": 2014,
+          "format": "film",
+          "iptvMatchHints": [
+            "Edge of Tomorrow",
+            "Live Die Repeat"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 563,
+          "tmdbMediaType": "movie",
+          "title": "Starship Troopers",
+          "year": 1997,
+          "format": "film",
+          "iptvMatchHints": [
+            "Starship Troopers"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "space-madness",
+      "collectionOrder": 6,
+      "title": "The Descent into Space Madness",
+      "subtitle": "Psychological Space",
+      "tagline": "The vacuum doesn't hate you. It just doesn't care.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Realism first, then dread, then cosmic reset.",
+      "description": "Space as psychological pressure cooker — NASA grit, botanist optimism, hell-dimension horror.",
+      "ratingMix": [
+        "PG",
+        "PG-13",
+        "R"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 690,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 568,
+          "tmdbMediaType": "movie",
+          "title": "Apollo 13",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Apollo 13"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 286217,
+          "tmdbMediaType": "movie",
+          "title": "The Martian",
+          "year": 2015,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Martian",
+            "Martian"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 1271,
+          "tmdbMediaType": "movie",
+          "title": "Sunshine",
+          "year": 2007,
+          "format": "film",
+          "iptvMatchHints": [
+            "Sunshine"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 8413,
+          "tmdbMediaType": "movie",
+          "title": "Event Horizon",
+          "year": 1997,
+          "format": "film",
+          "iptvMatchHints": [
+            "Event Horizon"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 62,
+          "tmdbMediaType": "movie",
+          "title": "2001: A Space Odyssey",
+          "year": 1968,
+          "format": "film",
+          "iptvMatchHints": [
+            "2001",
+            "2001 A Space Odyssey"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "anti-hero",
+      "collectionOrder": 7,
+      "title": "The Evolution of the Anti-Hero",
+      "subtitle": "Sympathy Without Forgiveness",
+      "tagline": "Sympathy for the devil, invoiced hourly.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Where critique and glamorization blur — prestige TV's default starts here.",
+      "description": "Five portraits of men who earn fascination without earning forgiveness.",
+      "ratingMix": [
+        "R",
+        "NC-17"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 720,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 103,
+          "tmdbMediaType": "movie",
+          "title": "Taxi Driver",
+          "year": 1976,
+          "format": "film",
+          "iptvMatchHints": [
+            "Taxi Driver"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 242582,
+          "tmdbMediaType": "movie",
+          "title": "Nightcrawler",
+          "year": 2014,
+          "format": "film",
+          "iptvMatchHints": [
+            "Nightcrawler"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 7345,
+          "tmdbMediaType": "movie",
+          "title": "There Will Be Blood",
+          "year": 2007,
+          "format": "film",
+          "iptvMatchHints": [
+            "There Will Be Blood"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 87825,
+          "tmdbMediaType": "movie",
+          "title": "The Master",
+          "year": 2012,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Master"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 475557,
+          "tmdbMediaType": "movie",
+          "title": "Joker",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Joker"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk",
+      "collectionOrder": 8,
+      "title": "Cyberpunk Dystopia",
+      "subtitle": "High Tech, Low Life",
+      "tagline": "High tech. Low life. Neon confession.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "These five films defined digital dystopia before every bass trailer.",
+      "description": "The canonical cyberpunk lane — rain, megacorps, augmented flesh, cities that never sleep.",
+      "ratingMix": [
+        "R",
+        "NR"
+      ],
+      "formatMix": [
+        "film",
+        "anime"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 78,
+          "tmdbMediaType": "movie",
+          "title": "Blade Runner",
+          "year": 1982,
+          "format": "film",
+          "iptvMatchHints": [
+            "Blade Runner"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 149,
+          "tmdbMediaType": "movie",
+          "title": "Akira",
+          "year": 1988,
+          "format": "film",
+          "iptvMatchHints": [
+            "Akira"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 9323,
+          "tmdbMediaType": "movie",
+          "title": "Ghost in the Shell",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Ghost in the Shell",
+            "GitS"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 5548,
+          "tmdbMediaType": "movie",
+          "title": "RoboCop",
+          "year": 1987,
+          "format": "film",
+          "iptvMatchHints": [
+            "RoboCop",
+            "Robocop"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 9886,
+          "tmdbMediaType": "movie",
+          "title": "Johnny Mnemonic",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Johnny Mnemonic"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "frontier-justice",
+      "collectionOrder": 9,
+      "title": "Frontier Justice",
+      "subtitle": "Western Revisionism",
+      "tagline": "The West was a story. Then it grew teeth.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "America's founding myth interrogated without losing saddle leather.",
+      "description": "Western revisionism in five acts — classical myth to Coen stoic coda.",
+      "ratingMix": [
+        "NR",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 690,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 14069,
+          "tmdbMediaType": "movie",
+          "title": "The Searchers",
+          "year": 1956,
+          "format": "film",
+          "iptvMatchHints": [
+            "Searchers",
+            "The Searchers"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 429,
+          "tmdbMediaType": "movie",
+          "title": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "format": "film",
+          "iptvMatchHints": [
+            "Good Bad Ugly",
+            "The Good the Bad and the Ugly"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 33,
+          "tmdbMediaType": "movie",
+          "title": "Unforgiven",
+          "year": 1992,
+          "format": "film",
+          "iptvMatchHints": [
+            "Unforgiven"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 4512,
+          "tmdbMediaType": "movie",
+          "title": "The Assassination of Jesse James by the Coward Robert Ford",
+          "year": 2007,
+          "format": "film",
+          "iptvMatchHints": [
+            "Jesse James",
+            "Assassination of Jesse James"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 44264,
+          "tmdbMediaType": "movie",
+          "title": "True Grit",
+          "year": 2010,
+          "format": "film",
+          "iptvMatchHints": [
+            "True Grit"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "cold-war",
+      "collectionOrder": 10,
+      "title": "The Cold War Paranoia",
+      "subtitle": "Espionage & Dread",
+      "tagline": "Trust no one. Especially the people who say you can.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "The Cold War ended; surveillance didn't.",
+      "description": "Espionage and institutional dread from Kubrick's war room to Spielberg's bridge trade.",
+      "ratingMix": [
+        "PG",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 660,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 935,
+          "tmdbMediaType": "movie",
+          "title": "Dr. Strangelove",
+          "year": 1964,
+          "format": "film",
+          "iptvMatchHints": [
+            "Dr Strangelove",
+            "Strangelove"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 1693,
+          "tmdbMediaType": "movie",
+          "title": "The Manchurian Candidate",
+          "year": 1962,
+          "format": "film",
+          "iptvMatchHints": [
+            "Manchurian Candidate"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 1970,
+          "tmdbMediaType": "movie",
+          "title": "The Conversation",
+          "year": 1974,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Conversation"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 49517,
+          "tmdbMediaType": "movie",
+          "title": "Tinker Tailor Soldier Spy",
+          "year": 2011,
+          "format": "film",
+          "iptvMatchHints": [
+            "Tinker Tailor",
+            "Tinker Tailor Soldier Spy"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 296524,
+          "tmdbMediaType": "movie",
+          "title": "Bridge of Spies",
+          "year": 2015,
+          "format": "film",
+          "iptvMatchHints": [
+            "Bridge of Spies"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "anatomy-horror",
+      "collectionOrder": 11,
+      "title": "Anatomy of Horror",
+      "subtitle": "Fear's Genealogy",
+      "tagline": "Fear has a genealogy. Follow it.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Each era needed a new monster — the last lives in the family tree.",
+      "description": "Horror's spine — psychological rupture, possession, found footage, generational trauma.",
+      "ratingMix": [
+        "R",
+        "NC-17"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 539,
+          "tmdbMediaType": "movie",
+          "title": "Psycho",
+          "year": 1960,
+          "format": "film",
+          "iptvMatchHints": [
+            "Psycho"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 9532,
+          "tmdbMediaType": "movie",
+          "title": "The Exorcist",
+          "year": 1973,
+          "format": "film",
+          "iptvMatchHints": [
+            "Exorcist",
+            "The Exorcist"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 694,
+          "tmdbMediaType": "movie",
+          "title": "The Shining",
+          "year": 1980,
+          "format": "film",
+          "iptvMatchHints": [
+            "Shining",
+            "The Shining"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 2667,
+          "tmdbMediaType": "movie",
+          "title": "The Blair Witch Project",
+          "year": 1999,
+          "format": "film",
+          "iptvMatchHints": [
+            "Blair Witch"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 493922,
+          "tmdbMediaType": "movie",
+          "title": "Hereditary",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Hereditary"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "comedy-endures",
+      "collectionOrder": 12,
+      "title": "Comedy That Endures",
+      "subtitle": "Jokes That Survive Replay",
+      "tagline": "Jokes that survive the replay button.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Study timing and commit — dated and funny aren't opposites.",
+      "description": "Five comedy modes that still kill — farce, spoof, loop, stoner noir, ensemble chaos.",
+      "ratingMix": [
+        "NR",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 540,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 960,
+          "tmdbMediaType": "movie",
+          "title": "Some Like It Hot",
+          "year": 1959,
+          "format": "film",
+          "iptvMatchHints": [
+            "Some Like It Hot"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 813,
+          "tmdbMediaType": "movie",
+          "title": "Airplane!",
+          "year": 1980,
+          "format": "film",
+          "iptvMatchHints": [
+            "Airplane",
+            "Airplane!"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 137,
+          "tmdbMediaType": "movie",
+          "title": "Groundhog Day",
+          "year": 1993,
+          "format": "film",
+          "iptvMatchHints": [
+            "Groundhog Day"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 115,
+          "tmdbMediaType": "movie",
+          "title": "The Big Lebowski",
+          "year": 1998,
+          "format": "film",
+          "iptvMatchHints": [
+            "Big Lebowski",
+            "Lebowski"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 59967,
+          "tmdbMediaType": "movie",
+          "title": "Bridesmaids",
+          "year": 2011,
+          "format": "film",
+          "iptvMatchHints": [
+            "Bridesmaids"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "love-beyond",
+      "collectionOrder": 13,
+      "title": "Love Beyond the Happy Ending",
+      "subtitle": "Romance as Architecture",
+      "tagline": "Some connections change you. Few stay.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Not meet-cute fluff — love as fate and choice.",
+      "description": "Romance as emotional architecture — restraint, conversation, memory erasure, painterly longing.",
+      "ratingMix": [
+        "PG",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 41206,
+          "tmdbMediaType": "movie",
+          "title": "Brief Encounter",
+          "year": 1945,
+          "format": "film",
+          "iptvMatchHints": [
+            "Brief Encounter"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 76,
+          "tmdbMediaType": "movie",
+          "title": "Before Sunrise",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Before Sunrise"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 843,
+          "tmdbMediaType": "movie",
+          "title": "In the Mood for Love",
+          "year": 2000,
+          "format": "film",
+          "iptvMatchHints": [
+            "In the Mood for Love"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 38,
+          "tmdbMediaType": "movie",
+          "title": "Eternal Sunshine of the Spotless Mind",
+          "year": 2004,
+          "format": "film",
+          "iptvMatchHints": [
+            "Eternal Sunshine"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 531428,
+          "tmdbMediaType": "movie",
+          "title": "Portrait of a Lady on Fire",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Portrait of a Lady on Fire"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "korean-wave",
+      "collectionOrder": 14,
+      "title": "The Korean Wave",
+      "subtitle": "Seoul Reinvents Genre",
+      "tagline": "Seoul reinvented genre — then ate the Oscars.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Blockbuster craft with auteur nerve — subtitles, zero compromise.",
+      "description": "Modern Korean cinema's global takeover in five swings.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "TV-MA"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 670,
+          "tmdbMediaType": "movie",
+          "title": "Oldboy",
+          "year": 2003,
+          "format": "film",
+          "iptvMatchHints": [
+            "Oldboy",
+            "Old Boy"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 9798,
+          "tmdbMediaType": "movie",
+          "title": "The Host",
+          "year": 2006,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Host",
+            "Gwoemul"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 396535,
+          "tmdbMediaType": "movie",
+          "title": "Train to Busan",
+          "year": 2016,
+          "format": "film",
+          "iptvMatchHints": [
+            "Train to Busan"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 496243,
+          "tmdbMediaType": "movie",
+          "title": "Parasite",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Parasite",
+            "Gisaengchung"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 705996,
+          "tmdbMediaType": "movie",
+          "title": "Decision to Leave",
+          "year": 2022,
+          "format": "film",
+          "iptvMatchHints": [
+            "Decision to Leave",
+            "Heojiho"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "japanese-essentials",
+      "collectionOrder": 15,
+      "title": "Japanese Cinema Essentials",
+      "subtitle": "Tatami to Spirit Worlds",
+      "tagline": "From tatami rooms to spirit worlds.",
+      "difficultyTier": "Cinephile Challenge",
+      "curatorsNote": "Seven Samurai and Tokyo Story reward patience — start when you have time.",
+      "description": "Japan's gift to world cinema — Kurosawa, Ozu, Miyazaki, Kore-eda.",
+      "ratingMix": [
+        "NR",
+        "PG",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film",
+        "anime"
+      ],
+      "estimatedRuntimeMinutes": 660,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 346,
+          "tmdbMediaType": "movie",
+          "title": "Seven Samurai",
+          "year": 1954,
+          "format": "film",
+          "iptvMatchHints": [
+            "Seven Samurai",
+            "Shichinin no samurai"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 2,
+          "tmdbId": 548,
+          "tmdbMediaType": "movie",
+          "title": "Rashomon",
+          "year": 1950,
+          "format": "film",
+          "iptvMatchHints": [
+            "Rashomon"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 18148,
+          "tmdbMediaType": "movie",
+          "title": "Tokyo Story",
+          "year": 1953,
+          "format": "film",
+          "iptvMatchHints": [
+            "Tokyo Story"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 4,
+          "tmdbId": 129,
+          "tmdbMediaType": "movie",
+          "title": "Spirited Away",
+          "year": 2001,
+          "format": "film",
+          "iptvMatchHints": [
+            "Spirited Away"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 505192,
+          "tmdbMediaType": "movie",
+          "title": "Shoplifters",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Shoplifters",
+            "Manbiki kazoku"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "cost-of-war",
+      "collectionOrder": 16,
+      "title": "The Cost of War",
+      "subtitle": "Anti-War War Movies",
+      "tagline": "Glory is the lie. Survival is the story.",
+      "difficultyTier": "Cinephile Challenge",
+      "curatorsNote": "Come and See is hardest last — not a casual Friday.",
+      "description": "Anti-war war movies — courts-martial, river madness, boot camp, Normandy, Belarusian hell.",
+      "ratingMix": [
+        "R",
+        "NR",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 690,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 975,
+          "tmdbMediaType": "movie",
+          "title": "Paths of Glory",
+          "year": 1957,
+          "format": "film",
+          "iptvMatchHints": [
+            "Paths of Glory"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 28,
+          "tmdbMediaType": "movie",
+          "title": "Apocalypse Now",
+          "year": 1979,
+          "format": "film",
+          "iptvMatchHints": [
+            "Apocalypse Now"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 600,
+          "tmdbMediaType": "movie",
+          "title": "Full Metal Jacket",
+          "year": 1987,
+          "format": "film",
+          "iptvMatchHints": [
+            "Full Metal Jacket"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 857,
+          "tmdbMediaType": "movie",
+          "title": "Saving Private Ryan",
+          "year": 1998,
+          "format": "film",
+          "iptvMatchHints": [
+            "Saving Private Ryan"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 25208,
+          "tmdbMediaType": "movie",
+          "title": "Come and See",
+          "year": 1985,
+          "format": "film",
+          "iptvMatchHints": [
+            "Come and See",
+            "Idi i smotri"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "heart-of-game",
+      "collectionOrder": 17,
+      "title": "Heart of the Game",
+      "subtitle": "Sports as Character Study",
+      "tagline": "Sweat, stats, and the clock you can't beat.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Even non-fans finish these — the games are metaphors.",
+      "description": "Sports cinema as character study — self-destruction, miracle, documentary kings, analytics.",
+      "ratingMix": [
+        "R",
+        "PG",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film",
+        "doc"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 1578,
+          "tmdbMediaType": "movie",
+          "title": "Raging Bull",
+          "year": 1980,
+          "format": "film",
+          "iptvMatchHints": [
+            "Raging Bull"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 1588,
+          "tmdbMediaType": "movie",
+          "title": "Hoosiers",
+          "year": 1986,
+          "format": "film",
+          "iptvMatchHints": [
+            "Hoosiers"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 10576,
+          "tmdbMediaType": "movie",
+          "title": "When We Were Kings",
+          "year": 1996,
+          "format": "doc",
+          "iptvMatchHints": [
+            "When We Were Kings"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 60308,
+          "tmdbMediaType": "movie",
+          "title": "Moneyball",
+          "year": 2011,
+          "format": "film",
+          "iptvMatchHints": [
+            "Moneyball"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 359724,
+          "tmdbMediaType": "movie",
+          "title": "Ford v Ferrari",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Ford v Ferrari",
+            "Le Mans 66"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "order-court",
+      "collectionOrder": 18,
+      "title": "Order in the Court",
+      "subtitle": "Courtroom Moral Theater",
+      "tagline": "The truth is a procedure. Justice is harder.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Legal procedurals teach argument and the gap between law and fairness.",
+      "description": "Courtroom drama as moral theater — jury room to systemic injustice.",
+      "ratingMix": [
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 389,
+          "tmdbMediaType": "movie",
+          "title": "12 Angry Men",
+          "year": 1957,
+          "format": "film",
+          "iptvMatchHints": [
+            "12 Angry Men",
+            "Twelve Angry Men"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 9443,
+          "tmdbMediaType": "movie",
+          "title": "A Few Good Men",
+          "year": 1992,
+          "format": "film",
+          "iptvMatchHints": [
+            "Few Good Men",
+            "A Few Good Men"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 819,
+          "tmdbMediaType": "movie",
+          "title": "Primal Fear",
+          "year": 1996,
+          "format": "film",
+          "iptvMatchHints": [
+            "Primal Fear"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 9416,
+          "tmdbMediaType": "movie",
+          "title": "A Time to Kill",
+          "year": 1996,
+          "format": "film",
+          "iptvMatchHints": [
+            "Time to Kill",
+            "A Time to Kill"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 522212,
+          "tmdbMediaType": "movie",
+          "title": "Just Mercy",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Just Mercy"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "animation-adults",
+      "collectionOrder": 19,
+      "title": "Animation for Adults",
+      "subtitle": "Drawn Frames, Grown Stakes",
+      "tagline": "Drawn frames. Grown-up stakes.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Proves animation isn't a genre — tissues mandatory for Fireflies.",
+      "description": "Animation beyond Saturday morning — symphonic experiment to multiverse craft revolution.",
+      "ratingMix": [
+        "G",
+        "R",
+        "PG",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film",
+        "anime"
+      ],
+      "estimatedRuntimeMinutes": 540,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 756,
+          "tmdbMediaType": "movie",
+          "title": "Fantasia",
+          "year": 1940,
+          "format": "film",
+          "iptvMatchHints": [
+            "Fantasia"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 19675,
+          "tmdbMediaType": "movie",
+          "title": "Fritz the Cat",
+          "year": 1972,
+          "format": "film",
+          "iptvMatchHints": [
+            "Fritz the Cat"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 12477,
+          "tmdbMediaType": "movie",
+          "title": "Grave of the Fireflies",
+          "year": 1988,
+          "format": "film",
+          "iptvMatchHints": [
+            "Grave of the Fireflies"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 4,
+          "tmdbId": 10681,
+          "tmdbMediaType": "movie",
+          "title": "WALL-E",
+          "year": 2008,
+          "format": "film",
+          "iptvMatchHints": [
+            "WALL-E",
+            "WALL E"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 324857,
+          "tmdbMediaType": "movie",
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Spider-Verse",
+            "Into the Spider-Verse"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "art-of-con",
+      "collectionOrder": 20,
+      "title": "The Art of the Con",
+      "subtitle": "Long Games & Marks",
+      "tagline": "Everyone's running a long game. Including you.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Cons mirror editing — misdirection, payoff, audience as mark.",
+      "description": "Grift evolution — classic sting to Irish sister revenge.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "TV-MA"
+      ],
+      "formatMix": [
+        "film",
+        "series"
+      ],
+      "estimatedRuntimeMinutes": 660,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 9277,
+          "tmdbMediaType": "movie",
+          "title": "The Sting",
+          "year": 1973,
+          "format": "film",
+          "iptvMatchHints": [
+            "The Sting"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 640,
+          "tmdbMediaType": "movie",
+          "title": "Catch Me If You Can",
+          "year": 2002,
+          "format": "film",
+          "iptvMatchHints": [
+            "Catch Me If You Can"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 168672,
+          "tmdbMediaType": "movie",
+          "title": "American Hustle",
+          "year": 2013,
+          "format": "film",
+          "iptvMatchHints": [
+            "American Hustle"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 256102,
+          "tmdbMediaType": "movie",
+          "title": "Focus",
+          "year": 2015,
+          "format": "film",
+          "iptvMatchHints": [
+            "Focus"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 194764,
+          "tmdbMediaType": "tv",
+          "title": "Bad Sisters",
+          "year": 2022,
+          "format": "series",
+          "iptvMatchHints": [
+            "Bad Sisters"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "cosa-nostra",
+      "collectionOrder": 21,
+      "title": "Cosa Nostra",
+      "subtitle": "Organized Crime Canon",
+      "tagline": "Family business. No exit interviews.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "The genre that ate prestige TV starts here.",
+      "description": "Organized crime's cinematic canon — Coppola epic to de-aging elegy.",
+      "ratingMix": [
+        "R",
+        "TV-MA"
+      ],
+      "formatMix": [
+        "film",
+        "series"
+      ],
+      "estimatedRuntimeMinutes": 780,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 238,
+          "tmdbMediaType": "movie",
+          "title": "The Godfather",
+          "year": 1972,
+          "format": "film",
+          "iptvMatchHints": [
+            "Godfather",
+            "The Godfather"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 2,
+          "tmdbId": 769,
+          "tmdbMediaType": "movie",
+          "title": "Goodfellas",
+          "year": 1990,
+          "format": "film",
+          "iptvMatchHints": [
+            "Goodfellas",
+            "GoodFellas"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 524,
+          "tmdbMediaType": "movie",
+          "title": "Casino",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Casino"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 37964,
+          "tmdbMediaType": "tv",
+          "title": "Gomorrah",
+          "year": 2014,
+          "format": "series",
+          "iptvMatchHints": [
+            "Gomorrah",
+            "Gomorra"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 5,
+          "tmdbId": 398978,
+          "tmdbMediaType": "movie",
+          "title": "The Irishman",
+          "year": 2019,
+          "format": "film",
+          "iptvMatchHints": [
+            "Irishman",
+            "The Irishman"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "lives-in-song",
+      "collectionOrder": 22,
+      "title": "Lives in Song",
+      "subtitle": "Music Biopics",
+      "tagline": "Biography as chorus and breakdown.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Genius and exploitation share a tour bus.",
+      "description": "Music biopics that prioritize performance and fracture.",
+      "ratingMix": [
+        "PG",
+        "PG-13",
+        "R"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 279,
+          "tmdbMediaType": "movie",
+          "title": "Amadeus",
+          "year": 1984,
+          "format": "film",
+          "iptvMatchHints": [
+            "Amadeus"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 1380,
+          "tmdbMediaType": "movie",
+          "title": "Ray",
+          "year": 2004,
+          "format": "film",
+          "iptvMatchHints": [
+            "Ray"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 1164,
+          "tmdbMediaType": "movie",
+          "title": "Walk the Line",
+          "year": 2005,
+          "format": "film",
+          "iptvMatchHints": [
+            "Walk the Line"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 424694,
+          "tmdbMediaType": "movie",
+          "title": "Bohemian Rhapsody",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Bohemian Rhapsody"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 614934,
+          "tmdbMediaType": "movie",
+          "title": "Elvis",
+          "year": 2022,
+          "format": "film",
+          "iptvMatchHints": [
+            "Elvis"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "capes-unmasked",
+      "collectionOrder": 23,
+      "title": "Capes Unmasked",
+      "subtitle": "Superhero Deconstruction",
+      "tagline": "When heroes need therapists.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Allergic reactions to MCU domination — the better rewatch.",
+      "description": "Superhero deconstruction — grounded origins to corporate blood satire.",
+      "ratingMix": [
+        "PG-13",
+        "R",
+        "TV-MA"
+      ],
+      "formatMix": [
+        "film",
+        "series"
+      ],
+      "estimatedRuntimeMinutes": 720,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 1573,
+          "tmdbMediaType": "movie",
+          "title": "Unbreakable",
+          "year": 2000,
+          "format": "film",
+          "iptvMatchHints": [
+            "Unbreakable"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 155,
+          "tmdbMediaType": "movie",
+          "title": "The Dark Knight",
+          "year": 2008,
+          "format": "film",
+          "iptvMatchHints": [
+            "Dark Knight",
+            "The Dark Knight"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 13183,
+          "tmdbMediaType": "movie",
+          "title": "Watchmen",
+          "year": 2009,
+          "format": "film",
+          "iptvMatchHints": [
+            "Watchmen"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 4,
+          "tmdbId": 263115,
+          "tmdbMediaType": "movie",
+          "title": "Logan",
+          "year": 2017,
+          "format": "film",
+          "iptvMatchHints": [
+            "Logan"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 76479,
+          "tmdbMediaType": "tv",
+          "title": "The Boys",
+          "year": 2019,
+          "format": "series",
+          "iptvMatchHints": [
+            "The Boys"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "earth-stress",
+      "collectionOrder": 24,
+      "title": "Earth Under Stress",
+      "subtitle": "Climate on Screen",
+      "tagline": "The planet is the protagonist now.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Concern to dread to gallows humor — matches how climate feelings evolved.",
+      "description": "Climate anxiety on screen — slideshow era to radical-action thriller.",
+      "ratingMix": [
+        "PG",
+        "PG-13",
+        "R"
+      ],
+      "formatMix": [
+        "doc",
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 9748,
+          "tmdbMediaType": "movie",
+          "title": "An Inconvenient Truth",
+          "year": 2006,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Inconvenient Truth"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 87508,
+          "tmdbMediaType": "movie",
+          "title": "Chasing Ice",
+          "year": 2012,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Chasing Ice"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 416644,
+          "tmdbMediaType": "movie",
+          "title": "Before the Flood",
+          "year": 2016,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Before the Flood"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 646380,
+          "tmdbMediaType": "movie",
+          "title": "Don't Look Up",
+          "year": 2021,
+          "format": "film",
+          "iptvMatchHints": [
+            "Don't Look Up",
+            "Dont Look Up"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 792933,
+          "tmdbMediaType": "movie",
+          "title": "How to Blow Up a Pipeline",
+          "year": 2022,
+          "format": "film",
+          "iptvMatchHints": [
+            "Blow Up a Pipeline",
+            "How to Blow Up a Pipeline"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "evidence-ethics",
+      "collectionOrder": 25,
+      "title": "Evidence & Ethics",
+      "subtitle": "Responsible True Crime",
+      "tagline": "True crime with the victim in frame.",
+      "difficultyTier": "Cinephile Challenge",
+      "curatorsNote": "Entertainment without exploitation — binge serialized titles responsibly.",
+      "description": "Responsible true crime — wrongful conviction to cult commune fallout.",
+      "ratingMix": [
+        "NR",
+        "TV-MA",
+        "R"
+      ],
+      "formatMix": [
+        "doc",
+        "series"
+      ],
+      "estimatedRuntimeMinutes": 840,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 14284,
+          "tmdbMediaType": "movie",
+          "title": "The Thin Blue Line",
+          "year": 1988,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Thin Blue Line",
+            "The Thin Blue Line"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 64449,
+          "tmdbMediaType": "tv",
+          "title": "Making a Murderer",
+          "year": 2015,
+          "format": "series",
+          "iptvMatchHints": [
+            "Making a Murderer"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 10060,
+          "tmdbMediaType": "tv",
+          "title": "The Staircase",
+          "year": 2004,
+          "format": "series",
+          "iptvMatchHints": [
+            "The Staircase",
+            "Soupçons"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 4,
+          "tmdbId": 287081,
+          "tmdbMediaType": "movie",
+          "title": "Citizenfour",
+          "year": 2014,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Citizenfour",
+            "Citizen Four"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 77074,
+          "tmdbMediaType": "tv",
+          "title": "Wild Wild Country",
+          "year": 2018,
+          "format": "series",
+          "iptvMatchHints": [
+            "Wild Wild Country"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "limited-legends",
+      "collectionOrder": 26,
+      "title": "Limited Run Legends",
+      "subtitle": "Finite Prestige TV",
+      "tagline": "One season. Permanent scar.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Best TV-as-novel era — no season 6 disappointment.",
+      "description": "Prestige limited series that don't sprawl — WWII to feudal Japan reboot.",
+      "ratingMix": [
+        "TV-MA",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "series"
+      ],
+      "estimatedRuntimeMinutes": 840,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 4613,
+          "tmdbMediaType": "tv",
+          "title": "Band of Brothers",
+          "year": 2001,
+          "format": "series",
+          "iptvMatchHints": [
+            "Band of Brothers"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 2,
+          "tmdbId": 71693,
+          "tmdbMediaType": "tv",
+          "title": "Chernobyl",
+          "year": 2019,
+          "format": "series",
+          "iptvMatchHints": [
+            "Chernobyl"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 81349,
+          "tmdbMediaType": "tv",
+          "title": "Mare of Easttown",
+          "year": 2021,
+          "format": "series",
+          "iptvMatchHints": [
+            "Mare of Easttown"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 87739,
+          "tmdbMediaType": "tv",
+          "title": "The Queen's Gambit",
+          "year": 2020,
+          "format": "series",
+          "iptvMatchHints": [
+            "Queens Gambit",
+            "Queen's Gambit"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 126308,
+          "tmdbMediaType": "tv",
+          "title": "Shōgun",
+          "year": 2024,
+          "format": "series",
+          "iptvMatchHints": [
+            "Shogun",
+            "Shōgun"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "black-cinema",
+      "collectionOrder": 27,
+      "title": "Voices of Black Cinema",
+      "subtitle": "Essential Frames",
+      "tagline": "Essential frames from Black filmmakers and stories.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Five films that shifted what studios thought audiences would pay to see.",
+      "description": "Black cinema canon — Brooklyn heat, Miami triptych, Wakanda scale, Hampton tragedy.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "PG"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 925,
+          "tmdbMediaType": "movie",
+          "title": "Do the Right Thing",
+          "year": 1989,
+          "format": "film",
+          "iptvMatchHints": [
+            "Do the Right Thing"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 832,
+          "tmdbMediaType": "movie",
+          "title": "Boyz n the Hood",
+          "year": 1991,
+          "format": "film",
+          "iptvMatchHints": [
+            "Boyz n the Hood",
+            "Boyz in the Hood"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 376867,
+          "tmdbMediaType": "movie",
+          "title": "Moonlight",
+          "year": 2016,
+          "format": "film",
+          "iptvMatchHints": [
+            "Moonlight"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 284054,
+          "tmdbMediaType": "movie",
+          "title": "Black Panther",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Black Panther"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 583091,
+          "tmdbMediaType": "movie",
+          "title": "Judas and the Black Messiah",
+          "year": 2021,
+          "format": "film",
+          "iptvMatchHints": [
+            "Judas and the Black Messiah"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "rainbow-canon",
+      "collectionOrder": 28,
+      "title": "Rainbow Canon",
+      "subtitle": "Queer Lives on Screen",
+      "tagline": "Queer lives on screen — beyond the tragic ending.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Five films that moved culture — ballroom to contemporary grief.",
+      "description": "LGBTQ+ cinema essentials — ballroom, cowboy heartbreak, period longing, ghost romance.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "NR"
+      ],
+      "formatMix": [
+        "film",
+        "doc"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 18404,
+          "tmdbMediaType": "movie",
+          "title": "Paris Is Burning",
+          "year": 1990,
+          "format": "doc",
+          "iptvMatchHints": [
+            "Paris Is Burning"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 2,
+          "tmdbId": 142,
+          "tmdbMediaType": "movie",
+          "title": "Brokeback Mountain",
+          "year": 2005,
+          "format": "film",
+          "iptvMatchHints": [
+            "Brokeback Mountain"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 258232,
+          "tmdbMediaType": "movie",
+          "title": "Carol",
+          "year": 2015,
+          "format": "film",
+          "iptvMatchHints": [
+            "Carol"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 376867,
+          "tmdbMediaType": "movie",
+          "title": "Moonlight",
+          "year": 2016,
+          "format": "film",
+          "iptvMatchHints": [
+            "Moonlight"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 916417,
+          "tmdbMediaType": "movie",
+          "title": "All of Us Strangers",
+          "year": 2023,
+          "format": "film",
+          "iptvMatchHints": [
+            "All of Us Strangers"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "anime-gateway",
+      "collectionOrder": 29,
+      "title": "Anime Gateway",
+      "subtitle": "Start Here",
+      "tagline": "Start here. Fall in love. Never finish your backlog.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "One collection to convert skeptics — each title a different reason.",
+      "description": "Anime onboarding without patronizing — Ghibli warmth to demon slaying spectacle.",
+      "ratingMix": [
+        "G",
+        "PG",
+        "PG-13",
+        "R"
+      ],
+      "formatMix": [
+        "anime",
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 540,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 8392,
+          "tmdbMediaType": "movie",
+          "title": "My Neighbor Totoro",
+          "year": 1988,
+          "format": "film",
+          "iptvMatchHints": [
+            "My Neighbor Totoro",
+            "Totoro"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 149,
+          "tmdbMediaType": "movie",
+          "title": "Akira",
+          "year": 1988,
+          "format": "film",
+          "iptvMatchHints": [
+            "Akira"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 9323,
+          "tmdbMediaType": "movie",
+          "title": "Ghost in the Shell",
+          "year": 1995,
+          "format": "film",
+          "iptvMatchHints": [
+            "Ghost in the Shell"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 372058,
+          "tmdbMediaType": "movie",
+          "title": "Your Name",
+          "year": 2016,
+          "format": "film",
+          "iptvMatchHints": [
+            "Your Name",
+            "Kimi no na wa"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 635302,
+          "tmdbMediaType": "movie",
+          "title": "Demon Slayer: Mugen Train",
+          "year": 2020,
+          "format": "film",
+          "iptvMatchHints": [
+            "Mugen Train",
+            "Demon Slayer Mugen Train"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "growing-up",
+      "collectionOrder": 30,
+      "title": "Growing Up on Screen",
+      "subtitle": "Coming-of-Age",
+      "tagline": "Childhood ends. Cameras stay rolling.",
+      "difficultyTier": "Fundamentals",
+      "curatorsNote": "Growing up doesn't stop at 18 — Past Lives is the adult coda.",
+      "description": "Coming-of-age as time machine — nostalgia, twelve-year trick, cringe truth.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "PG"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 570,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 228,
+          "tmdbMediaType": "movie",
+          "title": "Stand by Me",
+          "year": 1986,
+          "format": "film",
+          "iptvMatchHints": [
+            "Stand by Me"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 85350,
+          "tmdbMediaType": "movie",
+          "title": "Boyhood",
+          "year": 2014,
+          "format": "film",
+          "iptvMatchHints": [
+            "Boyhood"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 391713,
+          "tmdbMediaType": "movie",
+          "title": "Lady Bird",
+          "year": 2017,
+          "format": "film",
+          "iptvMatchHints": [
+            "Lady Bird"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 489925,
+          "tmdbMediaType": "movie",
+          "title": "Eighth Grade",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Eighth Grade"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 934433,
+          "tmdbMediaType": "movie",
+          "title": "Past Lives",
+          "year": 2023,
+          "format": "film",
+          "iptvMatchHints": [
+            "Past Lives"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "british-essentials",
+      "collectionOrder": 31,
+      "title": "British Cinema Essentials",
+      "subtitle": "Tea, Trauma, Framing",
+      "tagline": "Tea, trauma, and impeccable framing.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Lawrence is a commitment — subtitles rarely needed, patience always.",
+      "description": "British film identity — desert epic, Vienna noir, Edinburgh heroin, wartime speech.",
+      "ratingMix": [
+        "PG",
+        "R",
+        "PG-13"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 630,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 335,
+          "tmdbMediaType": "movie",
+          "title": "Lawrence of Arabia",
+          "year": 1962,
+          "format": "film",
+          "iptvMatchHints": [
+            "Lawrence of Arabia"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 2,
+          "tmdbId": 1092,
+          "tmdbMediaType": "movie",
+          "title": "The Third Man",
+          "year": 1949,
+          "format": "film",
+          "iptvMatchHints": [
+            "Third Man",
+            "The Third Man"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 627,
+          "tmdbMediaType": "movie",
+          "title": "Trainspotting",
+          "year": 1996,
+          "format": "film",
+          "iptvMatchHints": [
+            "Trainspotting"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 1124,
+          "tmdbMediaType": "movie",
+          "title": "This Is England",
+          "year": 2006,
+          "format": "film",
+          "iptvMatchHints": [
+            "This Is England"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 5,
+          "tmdbId": 45269,
+          "tmdbMediaType": "movie",
+          "title": "The King's Speech",
+          "year": 2010,
+          "format": "film",
+          "iptvMatchHints": [
+            "Kings Speech",
+            "The King's Speech"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "collectionOrder": 32,
+      "title": "América Latina",
+      "subtitle": "Magic, Violence, Memory",
+      "tagline": "Magic, violence, and memory south of the border.",
+      "difficultyTier": "Genre Deep-Dive",
+      "curatorsNote": "Spanish and Portuguese with purpose — magic realism to genre fusion.",
+      "description": "Latin American cinema landmarks — road trip, favela poetry, Cuaron autobiography.",
+      "ratingMix": [
+        "R",
+        "PG-13",
+        "TV-MA"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 600,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 1391,
+          "tmdbMediaType": "movie",
+          "title": "Y Tu Mamá También",
+          "year": 2001,
+          "format": "film",
+          "iptvMatchHints": [
+            "Y Tu Mama Tambien",
+            "Y Tu Mamá También"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 598,
+          "tmdbMediaType": "movie",
+          "title": "City of God",
+          "year": 2002,
+          "format": "film",
+          "iptvMatchHints": [
+            "City of God",
+            "Cidade de Deus"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 3,
+          "tmdbId": 1417,
+          "tmdbMediaType": "movie",
+          "title": "Pan's Labyrinth",
+          "year": 2006,
+          "format": "film",
+          "iptvMatchHints": [
+            "Pan's Labyrinth",
+            "Pans Labyrinth"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 426426,
+          "tmdbMediaType": "movie",
+          "title": "Roma",
+          "year": 2018,
+          "format": "film",
+          "iptvMatchHints": [
+            "Roma"
+          ],
+          "availabilityNote": "obscure"
+        },
+        {
+          "position": 5,
+          "tmdbId": 974576,
+          "tmdbMediaType": "movie",
+          "title": "Emilia Pérez",
+          "year": 2024,
+          "format": "film",
+          "iptvMatchHints": [
+            "Emilia Perez",
+            "Emilia Pérez"
+          ],
+          "availabilityNote": "obscure"
+        }
+      ]
+    },
+    {
+      "id": "kubrick-method",
+      "collectionOrder": 33,
+      "title": "The Kubrick Method",
+      "subtitle": "Auteur Boot Camp",
+      "tagline": "Control every frame. Disturb every viewer.",
+      "difficultyTier": "Cinephile Challenge",
+      "curatorsNote": "Perfectionism on set creates immortal unease — rewatch Rank 10 slot 1 here.",
+      "description": "Stanley Kubrick as auteur boot camp — satire, space, ultraviolence, horror maze.",
+      "ratingMix": [
+        "R",
+        "PG",
+        "PG-13",
+        "NC-17"
+      ],
+      "formatMix": [
+        "film"
+      ],
+      "estimatedRuntimeMinutes": 690,
+      "titles": [
+        {
+          "position": 1,
+          "tmdbId": 935,
+          "tmdbMediaType": "movie",
+          "title": "Dr. Strangelove",
+          "year": 1964,
+          "format": "film",
+          "iptvMatchHints": [
+            "Dr Strangelove"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 2,
+          "tmdbId": 62,
+          "tmdbMediaType": "movie",
+          "title": "2001: A Space Odyssey",
+          "year": 1968,
+          "format": "film",
+          "iptvMatchHints": [
+            "2001"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 3,
+          "tmdbId": 185,
+          "tmdbMediaType": "movie",
+          "title": "A Clockwork Orange",
+          "year": 1971,
+          "format": "film",
+          "iptvMatchHints": [
+            "Clockwork Orange",
+            "A Clockwork Orange"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 4,
+          "tmdbId": 694,
+          "tmdbMediaType": "movie",
+          "title": "The Shining",
+          "year": 1980,
+          "format": "film",
+          "iptvMatchHints": [
+            "Shining",
+            "The Shining"
+          ],
+          "availabilityNote": null
+        },
+        {
+          "position": 5,
+          "tmdbId": 345,
+          "tmdbMediaType": "movie",
+          "title": "Eyes Wide Shut",
+          "year": 1999,
+          "format": "film",
+          "iptvMatchHints": [
+            "Eyes Wide Shut"
+          ],
+          "availabilityNote": null
+        }
+      ]
+    }
+  ]
+}

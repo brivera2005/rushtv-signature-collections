@@ -1,0 +1,63 @@
+name: Collection feedback
+description: Suggest reorder, title swap, or a new collection
+title: "[Feedback] "
+labels:
+  - collection-feedback
+body:
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: Feedback type
+      description: What kind of change are you proposing?
+      options:
+        - vote-order — change collection rank on home screen (1–33)
+        - vote-title-swap — swap or replace a title within one collection
+        - proposal — new collection for Phase 2+
+    validations:
+      required: true
+
+  - type: input
+    id: collection_name
+    attributes:
+      label: Collection name
+      description: e.g. "Anatomy of a Heist" or "Proposed: Family Gateways"
+      placeholder: The Human Condition
+    validations:
+      required: true
+
+  - type: input
+    id: current_rank
+    attributes:
+      label: Current rank (if applicable)
+      description: Collection order 1–33, or "N/A" for new proposals
+      placeholder: "4"
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposal
+      description: Be specific — include proposed new order, title swaps with positions, or full Phase 2 hook
+      placeholder: |
+        Move "Anatomy of a Heist" from rank 4 to rank 6 because...
+        OR
+        In rank 4, swap position 2 (Rififi) with position 3 (Heat) because...
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Editorial rationale
+      description: Why does this serve viewers? Reference tagline / watch-order logic from COLLECTIONS.md
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Guidelines
+      options:
+        - label: I understand title order within collections is sacred unless consensus supports a swap
+          required: true
+        - label: I have checked COLLECTIONS.md for existing rationale and cross-list notes
+          required: false
