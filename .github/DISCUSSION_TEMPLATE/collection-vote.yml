@@ -1,43 +1,43 @@
 title: "Vote · "
 labels:
-  - vote
+ - vote
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Use **👍** / **👎** on comments in this thread as votes. See [VOTING.md](../VOTING.md) for full rules.
+ - type: markdown
+ attributes:
+ value: |
+ Use **👍** / **👎** on comments in this thread as votes. See [VOTING.md](../VOTING.md) for full rules.
 
-  - type: dropdown
-    id: vote_category
-    attributes:
-      label: Vote category
-      options:
-        - Collection Order — home-screen rank (1–33)
-        - Title order — within one collection
-        - Proposal — new Phase 2 collection
-    validations:
-      required: true
+ - type: dropdown
+ id: vote_category
+ attributes:
+ label: Vote category
+ options:
+ - Collection Order - home-screen rank (1 - 33)
+ - Title order - within one collection
+ - Proposal - new Phase 2 collection
+ validations:
+ required: true
 
-  - type: input
-    id: collection
-    attributes:
-      label: Collection
-      description: Name or proposed name
-      placeholder: The Korean Wave
-    validations:
-      required: true
+ - type: input
+ id: collection
+ attributes:
+ label: Collection
+ description: Name or proposed name
+ placeholder: The Korean Wave
+ validations:
+ required: true
 
-  - type: textarea
-    id: question
-    attributes:
-      label: Question or proposal
-      description: State the change clearly so others can react to individual comments
-      placeholder: Should "The Korean Wave" (rank 14) move above "Japanese Cinema Essentials" (rank 15)?
-    validations:
-      required: true
+ - type: textarea
+ id: question
+ attributes:
+ label: Question or proposal
+ description: State the change clearly so others can react to individual comments
+ placeholder: Should "The Korean Wave" (rank 14) move above "Japanese Cinema Essentials" (rank 15)?
+ validations:
+ required: true
 
-  - type: textarea
-    id: context
-    attributes:
-      label: Context
-      description: Link to COLLECTIONS.md section, prior threads, or viewing rationale
+ - type: textarea
+ id: context
+ attributes:
+ label: Context
+ description: Link to COLLECTIONS.md section, prior threads, or viewing rationale

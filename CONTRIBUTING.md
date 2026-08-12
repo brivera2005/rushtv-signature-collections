@@ -1,6 +1,6 @@
 # Contributing to RushTV Signature Collections
 
-Thank you for helping curate watch paths for the RushTV community. This repo is intentionally **public** while the app stays private — your votes and PRs shape what ships to homelab couches everywhere.
+Thank you for helping curate watch paths for the RushTV community. This repo is intentionally **public** while the app stays private - your votes and PRs shape what ships to homelab couches everywhere.
 
 ---
 
@@ -16,13 +16,13 @@ Thank you for helping curate watch paths for the RushTV community. This repo is 
 | **Collection threads** | One pinned thread per collection for title-order debate |
 | **Proposals** | New Phase 2 collections (see bottom of `COLLECTIONS.md`) |
 
-Use **👍** and **👎** reactions on comments as votes. One account, one reaction per comment — change your reaction if you change your mind.
+Use **👍** and **👎** reactions on comments as votes. One account, one reaction per comment - change your reaction if you change your mind.
 
 **Fallback:** [Issues](https://github.com/brivera2005/rushtv-signature-collections/issues/new/choose) with labels:
 
-- `vote-order` — reorder collections on the home screen
-- `vote-title-swap` — swap or replace a title *within* a collection (requires strong rationale)
-- `proposal` — new collection for a future manifest version
+- `vote-order` - reorder collections on the home screen
+- `vote-title-swap` - swap or replace a title *within* a collection (requires strong rationale)
+- `proposal` - new collection for a future manifest version
 
 ### 2. Pull requests (manifest edits)
 
@@ -30,10 +30,10 @@ When consensus is visible in Discussions/Issues, or you have a clear editorial f
 
 1. Fork this repo.
 2. Edit **both**:
-   - `COLLECTIONS.md` (human-readable)
-   - `collections.v1.json` (machine-readable — must stay in sync)
+ - `COLLECTIONS.md` (human-readable)
+ - `collections.v1.json` (machine-readable - must stay in sync)
 3. Open a PR referencing the Discussion or Issue number.
-4. Describe **why** order or titles changed — slot rationale matters.
+4. Describe **why** order or titles changed - slot rationale matters.
 
 **Do not** open drive-by PRs that reorder titles without community thread context unless fixing an obvious factual error (wrong year, wrong TMDB ID).
 
@@ -43,11 +43,11 @@ When consensus is visible in Discussions/Issues, or you have a clear editorial f
 
 | Rule | Detail |
 |------|--------|
-| **Collection rank (1–33)** | Open for community debate; merge when clear majority or maintainer judgment after discussion |
-| **Title order within a collection** | **Sacred by default** — each slot has rationale in the manifest; swaps need consensus |
-| **Cross-list titles** | Allowed — same `tmdbId` may appear in multiple collections with different rationales |
+| **Collection rank (1 - 33)** | Open for community debate; merge when clear majority or maintainer judgment after discussion |
+| **Title order within a collection** | **Sacred by default** - each slot has rationale in the manifest; swaps need consensus |
+| **Cross-list titles** | Allowed - same `tmdbId` may appear in multiple collections with different rationales |
 | **Phase 2 proposals** | Not ranked until promoted; discuss in Proposals category first |
-| **Sensitive collections** | Holocaust, extreme horror, true crime — extra scrutiny; content advisories stay in manifest |
+| **Sensitive collections** | Holocaust, extreme horror, true crime - extra scrutiny; content advisories stay in manifest |
 
 ---
 
@@ -55,9 +55,9 @@ When consensus is visible in Discussions/Issues, or you have a clear editorial f
 
 Maintainers merge manifest updates:
 
-- **Quarterly** — routine batch of accepted votes and fixes
-- **Ad hoc** — when a Discussion shows clear consensus (e.g. overwhelming 👍 on a reorder proposal)
-- **Hotfix** — factual errors (wrong TMDB ID, broken JSON) anytime
+- **Quarterly** - routine batch of accepted votes and fixes
+- **Ad hoc** - when a Discussion shows clear consensus (e.g. overwhelming 👍 on a reorder proposal)
+- **Hotfix** - factual errors (wrong TMDB ID, broken JSON) anytime
 
 After merge, `manifestVersion` in `collections.v1.json` may be incremented to signal app clients.
 
@@ -67,9 +67,9 @@ After merge, `manifestVersion` in `collections.v1.json` may be incremented to si
 
 Keep `collections.v1.json` aligned with the app bundle shape:
 
-- `manifestVersion` — integer; bump on breaking or editorial releases
-- `publishedAt` — ISO date string
-- `collections[]` — each with `id`, `collectionOrder`, `title`, `tagline`, `titles[]`
+- `manifestVersion` - integer; bump on breaking or editorial releases
+- `publishedAt` - ISO date string
+- `collections[]` - each with `id`, `collectionOrder`, `title`, `tagline`, `titles[]`
 - Each title: `position`, `tmdbId`, `tmdbMediaType`, `title`, `year`, `format`, optional `iptvMatchHints`, `availabilityNote`
 
 See the suggested shape in `COLLECTIONS.md` § Technical Notes.
